@@ -5,8 +5,8 @@ Checks if any value is false.
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/nand.min)
 [:scroll:](https://unpkg.com/@extra-boolean/nand/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [and], [nand].<br>
 > Similar: [and], [or], [not], [xor].
@@ -51,8 +51,8 @@ boolean.nand(true, true, true, true);
 - [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
 - [NAND gate](https://en.wikipedia.org/wiki/NAND_gate)
 
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[nand]: https://github.com/nodef/extra-boolean/wiki/nand
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[and]: https://github.com/golangf/extra-boolean/wiki/and
+[nand]: https://github.com/golangf/extra-boolean/wiki/nand
+[or]: https://github.com/golangf/extra-boolean/wiki/or
+[not]: https://github.com/golangf/extra-boolean/wiki/not
+[xor]: https://github.com/golangf/extra-boolean/wiki/xor

@@ -5,8 +5,8 @@ Checks if value is boolean.
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/is.min)
 [:scroll:](https://unpkg.com/@extra-boolean/is/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 <br>
 

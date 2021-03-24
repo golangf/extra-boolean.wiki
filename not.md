@@ -5,8 +5,8 @@ Checks if value is false.
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/not.min)
 [:scroll:](https://unpkg.com/@extra-boolean/not/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [and], [or], [not], [xor].
 
@@ -38,7 +38,7 @@ boolean.not(true);
 - [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate))
 - [Logical negation](https://en.wikipedia.org/wiki/Logical_negation)
 
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[and]: https://github.com/golangf/extra-boolean/wiki/and
+[or]: https://github.com/golangf/extra-boolean/wiki/or
+[not]: https://github.com/golangf/extra-boolean/wiki/not
+[xor]: https://github.com/golangf/extra-boolean/wiki/xor

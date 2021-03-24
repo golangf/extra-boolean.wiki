@@ -1,7 +1,6 @@
 Checks if all values are true.
-[:package:](https://www.npmjs.com/package/@extra-boolean/and)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [and], [nand].<br>
 > Similar: [and], [or], [not], [xor].
@@ -38,8 +37,8 @@ and(true, false, true, true) === false
 - [AND gate](https://en.wikipedia.org/wiki/AND_gate)
 - [Logical conjunction](https://en.wikipedia.org/wiki/Logical_conjunction)
 
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[nand]: https://github.com/nodef/extra-boolean/wiki/nand
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[and]: https://github.com/golangf/extra-boolean/wiki/and
+[nand]: https://github.com/golangf/extra-boolean/wiki/nand
+[or]: https://github.com/golangf/extra-boolean/wiki/or
+[not]: https://github.com/golangf/extra-boolean/wiki/not
+[xor]: https://github.com/golangf/extra-boolean/wiki/xor

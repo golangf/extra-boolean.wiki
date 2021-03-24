@@ -5,8 +5,8 @@ Checks if antecedent ⇏ consequent (a ⇏ b).
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/nimply.min)
 [:scroll:](https://unpkg.com/@extra-boolean/nimply/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [imply], [nimply].<br>
 > Similar: [imply], [eq].
@@ -45,6 +45,6 @@ boolean.nimply(false, false);
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
 - [NIMPLY gate](https://en.wikipedia.org/wiki/NIMPLY_gate)
 
-[imply]: https://github.com/nodef/extra-boolean/wiki/imply
-[nimply]: https://github.com/nodef/extra-boolean/wiki/nimply
-[eq]: https://github.com/nodef/extra-boolean/wiki/eq
+[imply]: https://github.com/golangf/extra-boolean/wiki/imply
+[nimply]: https://github.com/golangf/extra-boolean/wiki/nimply
+[eq]: https://github.com/golangf/extra-boolean/wiki/eq

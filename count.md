@@ -5,8 +5,8 @@ Counts no. of true values.
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/count.min)
 [:scroll:](https://unpkg.com/@extra-boolean/count/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Can be used to implement one-hot / one-cold detector.
 

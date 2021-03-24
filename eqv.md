@@ -5,8 +5,8 @@ Checks if antecedent ⇔ consequent (a ⇔ b).
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/eqv.min)
 [:scroll:](https://unpkg.com/@extra-boolean/eqv/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [eq], [neq].<br>
 > Similar: [imply], [eq].
@@ -46,6 +46,6 @@ boolean.eqv(true, false);
 - [Logical biconditional](https://en.wikipedia.org/wiki/Logical_biconditional)
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[imply]: https://github.com/nodef/extra-boolean/wiki/imply
-[eq]: https://github.com/nodef/extra-boolean/wiki/eq
-[neq]: https://github.com/nodef/extra-boolean/wiki/neq
+[imply]: https://github.com/golangf/extra-boolean/wiki/imply
+[eq]: https://github.com/golangf/extra-boolean/wiki/eq
+[neq]: https://github.com/golangf/extra-boolean/wiki/neq

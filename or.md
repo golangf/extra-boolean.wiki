@@ -5,8 +5,8 @@ Checks if any value is true.
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/or.min)
 [:scroll:](https://unpkg.com/@extra-boolean/or/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [or], [nor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -52,8 +52,8 @@ boolean.or(false, false, false, false);
 - [OR gate](https://en.wikipedia.org/wiki/OR_gate)
 - [Logical disjunction](https://en.wikipedia.org/wiki/Logical_disjunction)
 
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[nor]: https://github.com/nodef/extra-boolean/wiki/nor
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[or]: https://github.com/golangf/extra-boolean/wiki/or
+[nor]: https://github.com/golangf/extra-boolean/wiki/nor
+[and]: https://github.com/golangf/extra-boolean/wiki/and
+[not]: https://github.com/golangf/extra-boolean/wiki/not
+[xor]: https://github.com/golangf/extra-boolean/wiki/xor

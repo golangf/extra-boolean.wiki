@@ -5,8 +5,8 @@ Checks if even no. of values are true.
 [:vhs:](https://asciinema.org/a/337221)
 [:moon:](https://www.npmjs.com/package/@extra-boolean/xnor.min)
 [:scroll:](https://unpkg.com/@extra-boolean/xnor/)
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -51,8 +51,8 @@ boolean.xnor(true, true, true, false);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XNOR gate](https://en.wikipedia.org/wiki/XNOR_gate)
 
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
-[xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
+[xor]: https://github.com/golangf/extra-boolean/wiki/xor
+[xnor]: https://github.com/golangf/extra-boolean/wiki/xnor
+[and]: https://github.com/golangf/extra-boolean/wiki/and
+[or]: https://github.com/golangf/extra-boolean/wiki/or
+[not]: https://github.com/golangf/extra-boolean/wiki/not
