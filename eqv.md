@@ -1,10 +1,4 @@
 Checks if antecedent ⇔ consequent (a ⇔ b).
-[:package:](https://www.npmjs.com/package/@extra-boolean/eqv)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/eqv)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/eqv.min)
-[:scroll:](https://unpkg.com/@extra-boolean/eqv/)
 [:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
 [:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 

@@ -1,10 +1,4 @@
 Checks if any value is false.
-[:package:](https://www.npmjs.com/package/@extra-boolean/nand)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/nand)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/nand.min)
-[:scroll:](https://unpkg.com/@extra-boolean/nand/)
 [:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
 [:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 

@@ -1,10 +1,4 @@
 Checks if odd no. of values are true.
-[:package:](https://www.npmjs.com/package/@extra-boolean/xor)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
-[:running:](https://npm.runkit.com/@extra-boolean/xor)
-[:vhs:](https://asciinema.org/a/337221)
-[:moon:](https://www.npmjs.com/package/@extra-boolean/xor.min)
-[:scroll:](https://unpkg.com/@extra-boolean/xor/)
 [:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
 [:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
