@@ -33,3 +33,4 @@ boolean.Parse("disabled")
 
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
 - [normalize-bool: @watson](https://www.npmjs.com/package/Normalize-bool)
+- [Regex “is not a constant” compilation error](https://stackoverflow.com/q/37976076/1413259)

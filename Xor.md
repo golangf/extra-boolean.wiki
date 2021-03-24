@@ -41,6 +41,7 @@ boolean.Xor4(true, true, true, true)
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/Xor-operator)
 - [XOR gate](https://en.wikipedia.org/wiki/XOR_gate)
 - [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
+- [Is there no XOR operator for booleans in golang?](https://stackoverflow.com/q/23025694/1413259)
 
 [Xor]: https://github.com/golangf/extra-boolean/wiki/Xor
 [Xnor]: https://github.com/golangf/extra-boolean/wiki/Xnor
