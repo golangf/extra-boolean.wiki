@@ -13,25 +13,27 @@ Checks if antecedent ⇒ consequent (a ⇒ b).
 
 <br>
 
-```javascript
-boolean.imp(a, b);
+```go
+boolean.Imp(a, b)
 // a: antecedent
 // b: consequent
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.imp(false, false);
+boolean.Imp(false, false)
 // true
 
-boolean.imp(false, true);
+boolean.Imp(false, true)
 // true
 
-boolean.imp(true, true);
+boolean.Imp(true, true)
 // true
 
-boolean.imp(true, false);
+boolean.Imp(true, false)
 // false
 ```
 

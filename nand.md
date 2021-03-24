@@ -13,31 +13,27 @@ Checks if any value is false.
 
 <br>
 
-```javascript
-boolean.nand([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+boolean.Nand[n](a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.nand(true, false);
+boolean.Nand(true, false)
 // true
 
-boolean.nand(true, true);
+boolean.Nand(true, true)
 // false
 
-boolean.nand(true, true, false, true);
+boolean.Nand4(true, true, false, true)
 // true
 
-boolean.nand(true, true, true, true);
+boolean.Nand4(true, true, true, true)
 // false
 ```
 

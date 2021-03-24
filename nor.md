@@ -13,31 +13,27 @@ Checks if all values are false.
 
 <br>
 
-```javascript
-boolean.nor([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+boolean.Nor[n](a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.nor(false, false);
+boolean.Nor(false, false)
 // true
 
-boolean.nor(true, false);
+boolean.Nor(true, false)
 // false
 
-boolean.nor(false, false, false, false);
+boolean.Nor4(false, false, false, false)
 // true
 
-boolean.nor(false, false, true, false);
+boolean.Nor4(false, false, true, false)
 // false
 ```
 

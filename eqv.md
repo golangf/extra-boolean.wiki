@@ -13,25 +13,27 @@ Checks if antecedent ⇔ consequent (a ⇔ b).
 
 <br>
 
-```javascript
-boolean.eqv(a, b);
+```go
+boolean.Eqv(a, b)
 // a: antecedent
 // b: consequent
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.eqv(false, false);
+boolean.Eqv(false, false)
 // true
 
-boolean.eqv(true, true);
+boolean.Eqv(true, true)
 // true
 
-boolean.eqv(false, true);
+boolean.Eqv(false, true)
 // false
 
-boolean.eqv(true, false);
+boolean.Eqv(true, false)
 // false
 ```
 

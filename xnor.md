@@ -13,31 +13,27 @@ Checks if even no. of values are true.
 
 <br>
 
-```javascript
-boolean.xnor([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+boolean.Xnor[n](a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.xnor(true, true);
+boolean.Xnor(true, true)
 // true
 
-boolean.xnor(false, true);
+boolean.Xnor(false, true)
 // false
 
-boolean.xnor(true, true, false, false);
+boolean.Xnor4(true, true, false, false)
 // true
 
-boolean.xnor(true, true, true, false);
+boolean.Xnor4(true, true, true, false)
 // false
 ```
 

@@ -13,31 +13,27 @@ Checks if odd no. of values are true.
 
 <br>
 
-```javascript
-boolean.xor([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+boolean.Xor(a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.xor(true, false);
+boolean.Xor(true, false)
 // true
 
-boolean.xor(true, true);
+boolean.Xor(true, true)
 // false
 
-boolean.xor(true, true, true, false);
+boolean.Xor4(true, true, true, false)
 // true
 
-boolean.xor(true, true, true, true);
+boolean.Xor4(true, true, true, true)
 // false
 ```
 

@@ -1,5 +1,4 @@
 Counts no. of true values.
-[:package:](https://www.npmjs.com/package/@extra-boolean/count)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-boolean)
 [:running:](https://npm.runkit.com/@extra-boolean/count)
 [:vhs:](https://asciinema.org/a/337221)
@@ -12,32 +11,28 @@ Counts no. of true values.
 
 <br>
 
-```javascript
-boolean.count([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+Count[n](a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.count(true, true);
+boolean.Count(true, true)
 // 2
 
-boolean.count(true, false);
+boolean.Count(true, false)
 // 1
 
-boolean.count(true, true, true, false);
-// 3           ^     ^     ^
+boolean.Count4(true, true, true, false)
+// 3            ^     ^     ^
 
-boolean.count(false, true, false, false);
-// 1                  ^
+boolean.Count4(false, true, false, false)
+// 1                   ^
 ```
 
 <br>

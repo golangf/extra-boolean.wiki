@@ -10,22 +10,24 @@ Converts string to boolean.
 
 <br>
 
-```javascript
-boolean.parse(s);
+```go
+boolean.Parse(s)
 // s: a string
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.parse("1");
-boolean.parse("truthy");
-boolean.parse("not off");
+boolean.Parse("1")
+boolean.Parse("truthy")
+boolean.Parse("not off")
 // true
 
-boolean.parse("not true");
-boolean.parse("inactive");
-boolean.parse("disabled");
+boolean.Parse("not true")
+boolean.Parse("inactive")
+boolean.Parse("disabled")
 // false
 ```
 

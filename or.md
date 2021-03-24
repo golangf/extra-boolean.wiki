@@ -13,31 +13,27 @@ Checks if any value is true.
 
 <br>
 
-```javascript
-boolean.or([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+boolean.Or[n](a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.or(true, false);
+boolean.Or(true, false)
 // true
 
-boolean.or(false, false);
+boolean.Or(false, false)
 // false
 
-boolean.or(false, true, false, true);
+boolean.Or4(false, true, false, true)
 // true
 
-boolean.or(false, false, false, false);
+boolean.Or4(false, false, false, false)
 // false
 ```
 

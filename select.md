@@ -10,33 +10,29 @@ Checks if ith value is true.
 
 <br>
 
-```javascript
-boolean.select(i, [a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+boolean.Select[n](i, a, b, ...)
 // i: index
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.select(0, true, false);
+boolean.Select(0, true, false)
 // true            ^
 
-boolean.select(1, true, false);
+boolean.Select(1, true, false)
 // false                  ^
 
-boolean.select(1, true, true, false, false);
-// true                  ^
+boolean.Select4(1, true, true, false, false)
+// true                   ^
 
-boolean.select(2, true, true, false, false);
-// false                        ^
+boolean.Select4(2, true, true, false, false)
+// false                         ^
 ```
 
 <br>

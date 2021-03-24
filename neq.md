@@ -13,25 +13,27 @@ Checks if antecedent ⇎ consequent (a ⇎ b).
 
 <br>
 
-```javascript
-boolean.neq(a, b);
+```go
+boolean.Neq(a, b)
 // a: antecedent
 // b: consequent
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.neq(true, false)
+boolean.Neq(true, false)
 // true
 
-boolean.neq(false, true)
+boolean.Neq(false, true)
 // true
 
-boolean.neq(true, true)
+boolean.Neq(true, true)
 // false
 
-boolean.neq(false, false)
+boolean.Neq(false, false)
 // false
 ```
 

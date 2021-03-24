@@ -13,25 +13,27 @@ Checks if antecedent ⇏ consequent (a ⇏ b).
 
 <br>
 
-```javascript
-boolean.nimply(a, b);
+```go
+boolean.Nimply(a, b)
 // a: antecedent
 // b: consequent
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.nimply(true, false);
+boolean.Nimply(true, false)
 // true
 
-boolean.nimply(true, true);
+boolean.Nimply(true, true)
 // false
 
-boolean.nimply(false, true);
+boolean.Nimply(false, true)
 // false
 
-boolean.nimply(false, false);
+boolean.Nimply(false, false)
 // false
 ```
 

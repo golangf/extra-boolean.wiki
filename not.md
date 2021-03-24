@@ -12,18 +12,20 @@ Checks if value is false.
 
 <br>
 
-```javascript
-boolean.not(a);
+```go
+boolean.Not(a)
 // a: a boolean
 ```
 
-```javascript
-const boolean = require("extra-boolean");
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
 
-boolean.not(false);
+boolean.Not(false)
 // true
 
-boolean.not(true);
+boolean.Not(true)
 // false
 ```
 

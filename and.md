@@ -7,23 +7,28 @@ Checks if all values are true.
 
 <br>
 
-```javascript
-boolean.and([a], [b], [c], [d], [e], [f], [g], [h]);
+```go
+And[n](a, b, ...)
 // a: 1st boolean
 // b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
 ```
 
-```javascript
-and(true, true)              === true
-and(true, false)             === false
-and(true, true, true, true)  === true
-and(true, false, true, true) === false
+```go
+import (
+	boolean "github.com/golangf/extra-boolean"
+)
+
+boolean.And(true, true)
+// true
+
+boolean.And(true, false)
+// false
+
+boolean.And4(true, true, true, true)
+// true
+
+boolean.And4(true, false, true, true)
+// false
 ```
 
 <br>
