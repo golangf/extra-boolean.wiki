@@ -1,6 +1,6 @@
 Checks if any value is true.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Or)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Or)
 
 > Similar: [Or], [Nor].<br>
 > Similar: [And], [Or], [Not], [Xor].

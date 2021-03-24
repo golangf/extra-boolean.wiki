@@ -1,6 +1,6 @@
 Checks if antecedent ⇔ consequent (a ⇔ b).
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Eqv)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Eqv)
 
 > Similar: [Eq], [Neq].<br>
 > Similar: [Imply], [Eq].

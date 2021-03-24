@@ -1,6 +1,6 @@
 Converts string to boolean.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Parse)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Parse)
 
 <br>
 

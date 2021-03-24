@@ -1,6 +1,6 @@
 Checks if ith value is true.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Select)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Select)
 
 <br>
 

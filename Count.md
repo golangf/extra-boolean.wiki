@@ -1,6 +1,6 @@
 Counts no. of true values.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Count)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Count)
 
 > Can be used to implement one-hot / one-cold detector.
 

@@ -1,6 +1,6 @@
 Checks if any value is false.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Nand)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Nand)
 
 > Similar: [And], [Nand].<br>
 > Similar: [And], [Or], [Not], [Xor].

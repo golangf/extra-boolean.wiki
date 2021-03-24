@@ -1,6 +1,6 @@
 Checks if even no. of values are true.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Xnor)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Xnor)
 
 > Similar: [Xor], [Xnor].<br>
 > Similar: [And], [Or], [Not], [Xor].

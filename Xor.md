@@ -1,6 +1,6 @@
 Checks if odd no. of values are true.
-[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
-[:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
+[:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#Xor)
+[:blue_book:](https://github.com/golangf/extra-boolean/wiki/Xor)
 
 > Similar: [Xor], [Xnor].<br>
 > Similar: [And], [Or], [Not], [Xor].
