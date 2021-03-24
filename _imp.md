@@ -2,8 +2,8 @@ Checks if antecedent ⇒ consequent (a ⇒ b).
 [:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
 [:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
-> Similar: [imply], [nimply].<br>
-> Similar: [imply], [eq].
+> Similar: [Imply], [Nimply].<br>
+> Similar: [Imply], [Eq].
 
 <br>
 
@@ -42,6 +42,6 @@ boolean.Imp(true, false)
 - [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
 - [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)
 
-[imply]: https://github.com/golangf/extra-boolean/wiki/imply
-[nimply]: https://github.com/golangf/extra-boolean/wiki/nimply
-[eq]: https://github.com/golangf/extra-boolean/wiki/eq
+[Imply]: https://github.com/golangf/extra-boolean/wiki/Imply
+[Nimply]: https://github.com/golangf/extra-boolean/wiki/Nimply
+[Eq]: https://github.com/golangf/extra-boolean/wiki/Eq

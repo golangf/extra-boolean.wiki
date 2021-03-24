@@ -2,8 +2,8 @@ Checks if any value is false.
 [:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
 [:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
-> Similar: [and], [nand].<br>
-> Similar: [and], [or], [not], [xor].
+> Similar: [And], [Nand].<br>
+> Similar: [And], [Or], [Not], [Xor].
 
 <br>
 
@@ -38,11 +38,11 @@ boolean.Nand4(true, true, true, true)
 ## References
 
 - [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
-- [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
+- [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/And-operator)
 - [NAND gate](https://en.wikipedia.org/wiki/NAND_gate)
 
-[and]: https://github.com/golangf/extra-boolean/wiki/and
-[nand]: https://github.com/golangf/extra-boolean/wiki/nand
-[or]: https://github.com/golangf/extra-boolean/wiki/or
-[not]: https://github.com/golangf/extra-boolean/wiki/not
-[xor]: https://github.com/golangf/extra-boolean/wiki/xor
+[And]: https://github.com/golangf/extra-boolean/wiki/And
+[Nand]: https://github.com/golangf/extra-boolean/wiki/Nand
+[Or]: https://github.com/golangf/extra-boolean/wiki/Or
+[Not]: https://github.com/golangf/extra-boolean/wiki/Not
+[Xor]: https://github.com/golangf/extra-boolean/wiki/Xor

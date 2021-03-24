@@ -32,4 +32,4 @@ boolean.Parse("disabled")
 ## References
 
 - [boolean: @thenativeweb](https://www.npmjs.com/package/boolean)
-- [normalize-bool: @watson](https://www.npmjs.com/package/normalize-bool)
+- [normalize-bool: @watson](https://www.npmjs.com/package/Normalize-bool)

@@ -2,8 +2,8 @@ Checks if antecedent ⇎ consequent (a ⇎ b).
 [:newspaper:](https://pkg.go.dev/github.com/golangf/extra-boolean#section-documentation)
 [:blue_book:](https://github.com/golangf/extra-boolean/wiki/)
 
-> Similar: [eq], [neq].<br>
-> Similar: [imply], [eq].
+> Similar: [Eq], [Neq].<br>
+> Similar: [Imply], [Eq].
 
 <br>
 
@@ -38,10 +38,10 @@ boolean.Neq(false, false)
 ## References
 
 - [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
-- [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
+- [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/Eqv-operator)
 - [Logical biconditional](https://en.wikipedia.org/wiki/Logical_biconditional)
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[imply]: https://github.com/golangf/extra-boolean/wiki/imply
-[eq]: https://github.com/golangf/extra-boolean/wiki/eq
-[neq]: https://github.com/golangf/extra-boolean/wiki/neq
+[Imply]: https://github.com/golangf/extra-boolean/wiki/Imply
+[Eq]: https://github.com/golangf/extra-boolean/wiki/Eq
+[Neq]: https://github.com/golangf/extra-boolean/wiki/Neq
